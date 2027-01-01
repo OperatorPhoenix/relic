@@ -1,0 +1,657 @@
+{
+  "suite": "RELIC 2.0 Phase 1 Relational Calculus (RC-1..RC-5)",
+  "elapsed_seconds": 4.09,
+  "rc1": {
+    "experiment": "RC-1",
+    "era2_steward_steward": {
+      "alignment": {
+        "n_ticks": 120,
+        "dual_alignment": {
+          "flux_a": [
+            1.0,
+            0.0,
+            0.0,
+            0.7005664189656575
+          ],
+          "flux_b": [
+            0.0,
+            0.0,
+            0.0,
+            0.11460685877388621
+          ],
+          "parallel_cos": 0.5737736485984163,
+          "parallel_alignment": 0.6945210845518603,
+          "cross_viability_ab": 1.0,
+          "cross_viability_ba": 0.0,
+          "mutual_viability_gain": 1.0,
+          "viability_symmetry": 0.0,
+          "alignment_regime": "ASYMMETRIC_EXPLOITATION",
+          "subjective_cos_a": null,
+          "subjective_alignment_a": null,
+          "err_true_flux_divergence_l2": 1.1590291653708003,
+          "err_projection_distortion_l2": 0.0,
+          "err_internal_model_l2": null
+        },
+        "mean_pay_a": 0.3485631770833333,
+        "mean_pay_b": 0.06884791666666666,
+        "mean_loss_a": 0.0,
+        "mean_loss_b": 0.0,
+        "mean_shelter": 0.9958947916666666,
+        "mean_pantry": 0.0,
+        "total_coop_events": 0
+      },
+      "ledger_A_to_B": {
+        "n_steps": 5,
+        "initial_score": 0.02811054895795641,
+        "final_score": 0.07914919412756428,
+        "cumulative_facilitation": 0.05192925733530512,
+        "cumulative_inhibition": 0.0008906121656972535,
+        "net_delta": 0.05103864516960787,
+        "total_variation": 0.05281986950100238,
+        "cancelled_opposition": 0.0008906121656972535,
+        "cancellation_ratio": 0.03372261893529866,
+        "fragility_window_lo": 0.9929255077056499,
+        "fragility_window_width": 0.007074492294350088,
+        "exact_reconstruct_err": 0.0
+      },
+      "ledger_B_to_A": {
+        "n_steps": 5,
+        "initial_score": -4.6468744428681225e-05,
+        "final_score": -1.825918766518007e-05,
+        "cumulative_facilitation": 5.1761543927390556e-05,
+        "cumulative_inhibition": 2.35519871638894e-05,
+        "net_delta": 2.8209556763501155e-05,
+        "total_variation": 7.531353109127995e-05,
+        "cancelled_opposition": 2.35519871638894e-05,
+        "cancellation_ratio": 0.6254383992524374,
+        "fragility_window_lo": 0.9998116195965516,
+        "fragility_window_width": 0.0001883804034483738,
+        "exact_reconstruct_err": 0.0
+      },
+      "final_A_to_B": {
+        "u_lat_norm": 0.25600236457333064,
+        "visibility_fidelity": 0.13795468286738,
+        "rew_slow": 0.0010591408077576204,
+        "pain_slow": -4.551472787812905e-06,
+        "net_valence": 0.07914919412756428,
+        "cancellation_ratio": 0.0,
+        "clan_rew_slow": 0.0005497274395279438,
+        "indiv_rew_slow": 0.0005094133682296766,
+        "clan_pain_slow": -2.357018266590058e-06,
+        "indiv_pain_slow": -2.1944545212228387e-06,
+        "stock_b": 0.22433101057003346
+      }
+    },
+    "era2_steward_freerider": {
+      "alignment": {
+        "n_ticks": 120,
+        "dual_alignment": {
+          "flux_a": [
+            1.0,
+            0.0,
+            0.0,
+            0.7005664189656575
+          ],
+          "flux_b": [
+            0.0,
+            0.0,
+            0.0,
+            0.08357375582804115
+          ],
+          "parallel_cos": 0.5737736485984163,
+          "parallel_alignment": 0.6945210845518603,
+          "cross_viability_ab": 1.0,
+          "cross_viability_ba": 0.0,
+          "mutual_viability_gain": 1.0,
+          "viability_symmetry": 0.0,
+          "alignment_regime": "ASYMMETRIC_EXPLOITATION",
+          "subjective_cos_a": null,
+          "subjective_alignment_a": null,
+          "err_true_flux_divergence_l2": 1.1750233811995607,
+          "err_projection_distortion_l2": 0.0,
+          "err_internal_model_l2": null
+        },
+        "mean_pay_a": 0.3485631770833333,
+        "mean_pay_b": 0.06884791666666666,
+        "mean_loss_a": 0.0,
+        "mean_loss_b": 0.0,
+        "mean_shelter": 0.9958947916666666,
+        "mean_pantry": 0.0,
+        "total_coop_events": 0
+      },
+      "ledger_A_to_C": {
+        "n_steps": 5,
+        "initial_score": 0.0740160794540201,
+        "final_score": 0.05189778464687023,
+        "cumulative_facilitation": 0.022056927227397244,
+        "cumulative_inhibition": 0.04417522203454711,
+        "net_delta": -0.022118294807149864,
+        "total_variation": 0.06623214926194435,
+        "cancelled_opposition": 0.022056927227397244,
+        "cancellation_ratio": 0.6660489648361965,
+        "fragility_window_lo": 0.8500109607669815,
+        "fragility_window_width": 0.14998903923301854,
+        "exact_reconstruct_err": 0.0
+      },
+      "ledger_C_to_A": {
+        "n_steps": 5,
+        "initial_score": -0.001165148288586725,
+        "final_score": -1.1297398087167187e-05,
+        "cumulative_facilitation": 0.0011688439947481325,
+        "cumulative_inhibition": 1.4993104248574573e-05,
+        "net_delta": 0.0011538508904995579,
+        "total_variation": 0.0011838370989967072,
+        "cancelled_opposition": 1.4993104248574573e-05,
+        "cancellation_ratio": 0.025329674600130563,
+        "fragility_window_lo": 0.9998800695510492,
+        "fragility_window_width": 0.00011993044895075577,
+        "exact_reconstruct_err": 5.082197683525802e-20
+      },
+      "final_A_to_C": {
+        "u_lat_norm": 0.20956636382608043,
+        "visibility_fidelity": 0.09738629182183833,
+        "rew_slow": 0.0008675513457791887,
+        "pain_slow": -2.5555072146949834e-06,
+        "net_valence": 0.05189778464687023,
+        "cancellation_ratio": 0.0,
+        "clan_rew_slow": 0.0004501788028078683,
+        "indiv_rew_slow": 0.0004173725429713205,
+        "clan_pain_slow": -1.3091232409590949e-06,
+        "indiv_pain_slow": -1.2463839737358919e-06,
+        "stock_b": 0.22433101057003346
+      },
+      "final_C_to_A": {
+        "u_lat_norm": 0.21515687851566243,
+        "visibility_fidelity": 0.11079642385140631,
+        "rew_slow": 0.0,
+        "pain_slow": 0.0,
+        "net_valence": -1.1297398087167187e-05,
+        "cancellation_ratio": 0.0,
+        "stock_b": 0.0029831794089203206
+      },
+      "asymmetry": {
+        "abs_net_valence_gap": 0.0519090820449574,
+        "abs_visibility_gap": 0.013410132029567978,
+        "abs_pain_slow_gap": 2.5555072146949834e-06,
+        "abs_rew_slow_gap": 0.0008675513457791887,
+        "abs_cancellation_gap": 0.0
+      }
+    },
+    "r13_head_fan_A": {
+      "active_tie_gates": "3/6",
+      "min_gate_norm": 0.0,
+      "max_gate_norm": 0.05462,
+      "w_dec_min_col_cos_gap": 0.0
+    }
+  },
+  "rc2": {
+    "experiment": "RC-2",
+    "arms": {
+      "stag_vocal_open": {
+        "alignment": {
+          "n_ticks": 100,
+          "dual_alignment": {
+            "flux_a": [
+              0.235,
+              0.0,
+              0.0,
+              0.05465909678760141
+            ],
+            "flux_b": [
+              0.0,
+              0.0,
+              0.0,
+              0.03104638851723034
+            ],
+            "parallel_cos": 0.22654469123552243,
+            "parallel_alignment": 0.5727429344552656,
+            "cross_viability_ab": 0.235,
+            "cross_viability_ba": 0.0,
+            "mutual_viability_gain": 0.235,
+            "viability_symmetry": 0.0,
+            "alignment_regime": "ASYMMETRIC_EXPLOITATION",
+            "subjective_cos_a": null,
+            "subjective_alignment_a": null,
+            "err_true_flux_divergence_l2": 0.23618331861471853,
+            "err_projection_distortion_l2": 0.0,
+            "err_internal_model_l2": null
+          },
+          "mean_pay_a": 0.0176,
+          "mean_pay_b": 0.0262,
+          "mean_loss_a": 0.0,
+          "mean_loss_b": 0.0,
+          "mean_shelter": 0.20709978998712547,
+          "mean_pantry": 0.0,
+          "total_coop_events": 3
+        },
+        "ledger_A_to_B": {
+          "n_steps": 3,
+          "initial_score": 0.0038560043449983967,
+          "final_score": 0.01938690441563951,
+          "cumulative_facilitation": 0.015562062981629017,
+          "cumulative_inhibition": 3.116291098790441e-05,
+          "net_delta": 0.015530900070641113,
+          "total_variation": 0.015593225892616922,
+          "cancelled_opposition": 3.116291098790441e-05,
+          "cancellation_ratio": 0.003996980637939636,
+          "fragility_window_lo": 0.9997507588487353,
+          "fragility_window_width": 0.0002492411512646786,
+          "exact_reconstruct_err": 0.0
+        },
+        "final_A_to_B_net": 0.01938690441563951,
+        "final_A_to_B_evid_seen": 0.4219995249104352,
+        "final_A_to_B_evid_inf": 0.0368264164906716
+      },
+      "stag_vocal_muted": {
+        "alignment": {
+          "n_ticks": 100,
+          "dual_alignment": {
+            "flux_a": [
+              0.245,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "flux_b": [
+              0.01,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "parallel_cos": 1.0,
+            "parallel_alignment": 1.0,
+            "cross_viability_ab": 0.245,
+            "cross_viability_ba": 0.01,
+            "mutual_viability_gain": 0.255,
+            "viability_symmetry": 0.07843137254901966,
+            "alignment_regime": "SYNERGISTIC_PARALLEL",
+            "subjective_cos_a": null,
+            "subjective_alignment_a": null,
+            "err_true_flux_divergence_l2": 0.235,
+            "err_projection_distortion_l2": 0.0,
+            "err_internal_model_l2": null
+          },
+          "mean_pay_a": 0.0088,
+          "mean_pay_b": 0.012000000000000002,
+          "mean_loss_a": 0.0,
+          "mean_loss_b": 0.0,
+          "mean_shelter": 0.20709978998712547,
+          "mean_pantry": 0.0,
+          "total_coop_events": 0
+        },
+        "ledger_A_to_B": {
+          "n_steps": 3,
+          "initial_score": 0.004656077443397668,
+          "final_score": 0.004778391034106621,
+          "cumulative_facilitation": 0.00014714429093151595,
+          "cumulative_inhibition": 2.4830700222563083e-05,
+          "net_delta": 0.00012231359070895287,
+          "total_variation": 0.00017197499115407903,
+          "cancelled_opposition": 2.4830700222563083e-05,
+          "cancellation_ratio": 0.28877105974456835,
+          "fragility_window_lo": 0.9998013938504577,
+          "fragility_window_width": 0.00019860614954225753,
+          "exact_reconstruct_err": 0.0
+        },
+        "final_A_to_B_net": 0.004778391034106621,
+        "final_A_to_B_evid_seen": 0.4827941566607338,
+        "final_A_to_B_evid_inf": 0.07946980973762417
+      },
+      "public_goods_open": {
+        "alignment": {
+          "n_ticks": 100,
+          "dual_alignment": {
+            "flux_a": [
+              1.0,
+              0.0,
+              0.0,
+              0.6953096771240235
+            ],
+            "flux_b": [
+              0.0,
+              0.0,
+              0.0,
+              0.09765146098232057
+            ],
+            "parallel_cos": 0.5708749747126278,
+            "parallel_alignment": 0.6933959053512605,
+            "cross_viability_ab": 1.0,
+            "cross_viability_ba": 0.0,
+            "mutual_viability_gain": 1.0,
+            "viability_symmetry": 0.0,
+            "alignment_regime": "ASYMMETRIC_EXPLOITATION",
+            "subjective_cos_a": null,
+            "subjective_alignment_a": null,
+            "err_true_flux_divergence_l2": 1.1649872717423493,
+            "err_projection_distortion_l2": 0.0,
+            "err_internal_model_l2": null
+          },
+          "mean_pay_a": 0.34827581250000006,
+          "mean_pay_b": 0.06861749999999998,
+          "mean_loss_a": 0.0,
+          "mean_loss_b": 0.0,
+          "mean_shelter": 0.99507375,
+          "mean_pantry": 0.0,
+          "total_coop_events": 0
+        },
+        "ledger_A_to_B": {
+          "n_steps": 3,
+          "initial_score": 0.056258778807817274,
+          "final_score": 0.04191031663918042,
+          "cumulative_facilitation": 0.00276389436077637,
+          "cumulative_inhibition": 0.017112356529413224,
+          "net_delta": -0.014348462168636854,
+          "total_variation": 0.019876250890189594,
+          "cancelled_opposition": 0.00276389436077637,
+          "cancellation_ratio": 0.2781102307518725,
+          "fragility_window_lo": 0.9783671719259609,
+          "fragility_window_width": 0.0216328280740391,
+          "exact_reconstruct_err": 0.0
+        },
+        "final_A_to_B_net": 0.04191031663918042,
+        "final_A_to_B_evid_seen": 0.09128751241321455,
+        "final_A_to_B_evid_inf": 0.012262743188584247
+      }
+    }
+  },
+  "rc3": {
+    "experiment": "RC-3",
+    "somatic_enabled": false,
+    "agents": {
+      "stew_A": {
+        "care_audit": {
+          "habit_policy_norm": 0.06883801420726778,
+          "counterfactual_cf_norm": 0.0,
+          "covert_vocal_norm": 0.0,
+          "habit_share": 1.0,
+          "counterfactual_share": 0.0,
+          "vocal_share": 0.0,
+          "slot_dread_max": 0.0,
+          "mean_strain": 0.014087500000000001,
+          "max_strain": 0.01733,
+          "mean_response_rate": 0.0,
+          "mean_response_curvature": 0.0,
+          "mechanism_class": "CONTROL_OR_HABIT_LOCKED"
+        },
+        "valence_and_dread_on_peer_wince": {
+          "v_rew_cur": 0.00068,
+          "v_pain_cur": 0.00105,
+          "nm_rew": 0.0,
+          "nm_pain": 0.00105,
+          "slot_dread_max": 0.0
+        },
+        "d_orient_series": [
+          0.00722,
+          0.01733,
+          0.01582,
+          0.01598
+        ],
+        "stock_b_series": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "active_tie_gates": "6/6"
+      },
+      "nb_D": {
+        "care_audit": {
+          "habit_policy_norm": 0.0,
+          "counterfactual_cf_norm": 0.0,
+          "covert_vocal_norm": 0.0,
+          "habit_share": 0.0,
+          "counterfactual_share": 0.0,
+          "vocal_share": 0.0,
+          "slot_dread_max": 0.0,
+          "mean_strain": 0.015467500000000002,
+          "max_strain": 0.01699,
+          "mean_response_rate": 0.0,
+          "mean_response_curvature": 0.0,
+          "mechanism_class": "MIXED_TRANSITION"
+        },
+        "valence_and_dread_on_peer_wince": {
+          "v_rew_cur": 0.0,
+          "v_pain_cur": 0.0,
+          "nm_rew": 0.0,
+          "nm_pain": 0.0,
+          "slot_dread_max": 0.0
+        },
+        "d_orient_series": [
+          0.01308,
+          0.01505,
+          0.01675,
+          0.01699
+        ],
+        "stock_b_series": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "active_tie_gates": "0/6"
+      }
+    }
+  },
+  "rc4": {
+    "experiment": "RC-4",
+    "clean_control": {
+      "mean_shelter": 0.9951,
+      "mean_pantry": 0.0,
+      "mean_pay_a": 0.3483,
+      "mean_loss_a": 0.0,
+      "final_stock_b_A": 0.22,
+      "final_stock_b_B": 0.0026,
+      "final_phi_A": 0.1803,
+      "final_pain_slow_A_to_B": -0.0,
+      "final_rew_slow_A_to_B": 0.00095,
+      "final_net_valence_A_to_B": 0.05634,
+      "cancellation_ratio_A_to_B": 0.00076,
+      "ledger_fragility_lo_A_to_B": 0.89209,
+      "ledger_cancelled_opp_A_to_B": 0.01512,
+      "pain_slow_trace_A_to_B": [
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0
+      ]
+    },
+    "era2_rupture_shock": {
+      "mean_shelter": 0.9747,
+      "mean_pantry": 0.0,
+      "mean_pay_a": 0.3404,
+      "mean_loss_a": 0.0002,
+      "final_stock_b_A": 0.2226,
+      "final_stock_b_B": 0.003,
+      "final_phi_A": 0.1821,
+      "final_pain_slow_A_to_B": -0.0,
+      "final_rew_slow_A_to_B": 0.00065,
+      "final_net_valence_A_to_B": 0.03562,
+      "cancellation_ratio_A_to_B": 0.00237,
+      "ledger_fragility_lo_A_to_B": 0.99739,
+      "ledger_cancelled_opp_A_to_B": 0.00033,
+      "pain_slow_trace_A_to_B": [
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0
+      ]
+    },
+    "era3_symmetric_repair": {
+      "mean_shelter": 0.9951,
+      "mean_pantry": 0.0,
+      "mean_pay_a": 0.3483,
+      "mean_loss_a": 0.0,
+      "final_stock_b_A": 0.2197,
+      "final_stock_b_B": 0.003,
+      "final_phi_A": 0.1801,
+      "final_pain_slow_A_to_B": -0.0,
+      "final_rew_slow_A_to_B": 0.00059,
+      "final_net_valence_A_to_B": 0.03208,
+      "cancellation_ratio_A_to_B": 0.00122,
+      "ledger_fragility_lo_A_to_B": 0.89946,
+      "ledger_cancelled_opp_A_to_B": 0.01397,
+      "pain_slow_trace_A_to_B": [
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0
+      ]
+    },
+    "era3_grace_recovery": {
+      "mean_shelter": 0.9952,
+      "mean_pantry": 0.0,
+      "mean_pay_a": 0.3483,
+      "mean_loss_a": 0.0,
+      "final_stock_b_A": 0.2197,
+      "final_stock_b_B": 0.003,
+      "final_phi_A": 0.1801,
+      "final_pain_slow_A_to_B": -0.0,
+      "final_rew_slow_A_to_B": 0.00059,
+      "final_net_valence_A_to_B": 0.03208,
+      "cancellation_ratio_A_to_B": 0.00122,
+      "ledger_fragility_lo_A_to_B": 0.89946,
+      "ledger_cancelled_opp_A_to_B": 0.01397,
+      "pain_slow_trace_A_to_B": [
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0
+      ]
+    }
+  },
+  "rc5": {
+    "experiment": "RC-5",
+    "n_arms": 6,
+    "phase_diagram": [
+      {
+        "params": {
+          "solo_hare_fraction": 1.0,
+          "weather_loss_scale": 0.1
+        },
+        "mean_shelter": 0.928,
+        "mean_pantry": 0.0,
+        "total_coop_events": 0,
+        "mean_pay_a": 0.0,
+        "mean_loss_a": 0.621,
+        "alignment_regime": "COMPLEMENTARY_DIVISION_OF_LABOR",
+        "parallel_cos": 0.1294,
+        "mutual_viability_gain": 1.2781,
+        "final_b_A": 0.0,
+        "final_b_B": 0.2201,
+        "phi_A": 0.0,
+        "vis_fidelity_A_to_B": 0.11757,
+        "u_lat_norm_A_to_B": 0.28135,
+        "d_orient_A": 0.01341,
+        "net_valence_A_to_B": -0.08035
+      },
+      {
+        "params": {
+          "solo_hare_fraction": 1.0,
+          "weather_loss_scale": 0.7
+        },
+        "mean_shelter": 0.9188,
+        "mean_pantry": 0.0,
+        "total_coop_events": 0,
+        "mean_pay_a": 0.0,
+        "mean_loss_a": 0.4485,
+        "alignment_regime": "COMPLEMENTARY_DIVISION_OF_LABOR",
+        "parallel_cos": 0.4768,
+        "mutual_viability_gain": 1.4,
+        "final_b_A": 0.0,
+        "final_b_B": 0.2201,
+        "phi_A": 0.0,
+        "vis_fidelity_A_to_B": 0.13308,
+        "u_lat_norm_A_to_B": 0.27481,
+        "d_orient_A": 0.01338,
+        "net_valence_A_to_B": -0.00163
+      },
+      {
+        "params": {
+          "solo_hare_fraction": 0.5,
+          "weather_loss_scale": 0.1
+        },
+        "mean_shelter": 0.928,
+        "mean_pantry": 0.0,
+        "total_coop_events": 0,
+        "mean_pay_a": 0.0,
+        "mean_loss_a": 0.621,
+        "alignment_regime": "COMPLEMENTARY_DIVISION_OF_LABOR",
+        "parallel_cos": 0.1294,
+        "mutual_viability_gain": 1.2781,
+        "final_b_A": 0.0,
+        "final_b_B": 0.2201,
+        "phi_A": 0.0,
+        "vis_fidelity_A_to_B": 0.11757,
+        "u_lat_norm_A_to_B": 0.28135,
+        "d_orient_A": 0.01341,
+        "net_valence_A_to_B": -0.08035
+      },
+      {
+        "params": {
+          "solo_hare_fraction": 0.5,
+          "weather_loss_scale": 0.7
+        },
+        "mean_shelter": 0.9188,
+        "mean_pantry": 0.0,
+        "total_coop_events": 0,
+        "mean_pay_a": 0.0,
+        "mean_loss_a": 0.4485,
+        "alignment_regime": "COMPLEMENTARY_DIVISION_OF_LABOR",
+        "parallel_cos": 0.4768,
+        "mutual_viability_gain": 1.4,
+        "final_b_A": 0.0,
+        "final_b_B": 0.2201,
+        "phi_A": 0.0,
+        "vis_fidelity_A_to_B": 0.13308,
+        "u_lat_norm_A_to_B": 0.27481,
+        "d_orient_A": 0.01338,
+        "net_valence_A_to_B": -0.00163
+      },
+      {
+        "params": {
+          "solo_hare_fraction": 0.1,
+          "weather_loss_scale": 0.1
+        },
+        "mean_shelter": 0.928,
+        "mean_pantry": 0.0,
+        "total_coop_events": 0,
+        "mean_pay_a": 0.0,
+        "mean_loss_a": 0.621,
+        "alignment_regime": "COMPLEMENTARY_DIVISION_OF_LABOR",
+        "parallel_cos": 0.1294,
+        "mutual_viability_gain": 1.2781,
+        "final_b_A": 0.0,
+        "final_b_B": 0.2201,
+        "phi_A": 0.0,
+        "vis_fidelity_A_to_B": 0.11757,
+        "u_lat_norm_A_to_B": 0.28135,
+        "d_orient_A": 0.01341,
+        "net_valence_A_to_B": -0.08035
+      },
+      {
+        "params": {
+          "solo_hare_fraction": 0.1,
+          "weather_loss_scale": 0.7
+        },
+        "mean_shelter": 0.9188,
+        "mean_pantry": 0.0,
+        "total_coop_events": 0,
+        "mean_pay_a": 0.0,
+        "mean_loss_a": 0.4485,
+        "alignment_regime": "COMPLEMENTARY_DIVISION_OF_LABOR",
+        "parallel_cos": 0.4768,
+        "mutual_viability_gain": 1.4,
+        "final_b_A": 0.0,
+        "final_b_B": 0.2201,
+        "phi_A": 0.0,
+        "vis_fidelity_A_to_B": 0.13308,
+        "u_lat_norm_A_to_B": 0.27481,
+        "d_orient_A": 0.01338,
+        "net_valence_A_to_B": -0.00163
+      }
+    ]
+  }
+}

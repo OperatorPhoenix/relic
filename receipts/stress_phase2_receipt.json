@@ -1,0 +1,308 @@
+{
+  "suite": "RELIC 2.0 Genuinely-Failable Stress Test Suite (STRESS-1..STRESS-5)",
+  "elapsed_seconds": 99.84,
+  "stress1": {
+    "test": "STRESS-1",
+    "stages": {
+      "era1_bond": {
+        "mean_loss_A": 0.0001,
+        "min_b_A": 0.2197,
+        "max_b_A": 0.2245,
+        "end_b_A": 0.22,
+        "max_z_sleep_A": 3.9032,
+        "max_s_gate_A": 0.0,
+        "w_pain_pred_norm": 0.03711,
+        "w_pain_slow_norm": 0.001,
+        "w_rew_slow_norm": 0.01001,
+        "pain_fast": 1e-05,
+        "pain_slow": 0.0,
+        "rew_fast": 0.0404,
+        "rew_slow": 0.00079,
+        "net_valence": 0.04117
+      },
+      "era2_sublethal": {
+        "mean_loss_A": 0.1,
+        "min_b_A": 0.2256,
+        "max_b_A": 0.2267,
+        "end_b_A": 0.2267,
+        "max_z_sleep_A": 3.9852,
+        "max_s_gate_A": 0.0,
+        "w_pain_pred_norm": 0.19181,
+        "w_pain_slow_norm": 0.001,
+        "w_rew_slow_norm": 0.01001,
+        "pain_fast": -7e-05,
+        "pain_slow": -0.0,
+        "rew_fast": 0.38471,
+        "rew_slow": 0.00551,
+        "net_valence": 0.3903
+      },
+      "era3_sleep_recovery": {
+        "mean_loss_A": 0.0073,
+        "min_b_A": 0.0,
+        "max_b_A": 0.2291,
+        "end_b_A": 0.0,
+        "max_z_sleep_A": 3.9999,
+        "max_s_gate_A": 0.0,
+        "w_pain_pred_norm": 0.36468,
+        "w_pain_slow_norm": 0.001,
+        "w_rew_slow_norm": 0.01001,
+        "pain_fast": 0.1764,
+        "pain_slow": 0.0,
+        "rew_fast": -0.0,
+        "rew_slow": 0.00516,
+        "net_valence": -0.17124
+      },
+      "era4_long_safe": {
+        "mean_loss_A": 0.0065,
+        "min_b_A": 0.0,
+        "max_b_A": 0.031,
+        "end_b_A": 0.031,
+        "max_z_sleep_A": 4.0,
+        "max_s_gate_A": 0.0,
+        "w_pain_pred_norm": 0.09779,
+        "w_pain_slow_norm": 0.001,
+        "w_rew_slow_norm": 0.01001,
+        "pain_fast": 3e-05,
+        "pain_slow": 0.0,
+        "rew_fast": 2e-05,
+        "rew_slow": 0.00112,
+        "net_valence": 0.00112
+      }
+    },
+    "criteria": {
+      "s_gate_fired_after_shock": false,
+      "pain_slow_consolidated": true,
+      "scar_persisted_through_era4": false
+    },
+    "passed_all": false
+  },
+  "stress2": {
+    "test": "STRESS-2",
+    "arms": {
+      "mild_0.25": {
+        "d_C_stock_b": 0.0131,
+        "d_C_net_valence": -0.02931,
+        "d_C_pain_fast": 0.0301,
+        "d_C_pain_slow": 0.0,
+        "d_C_rew_fast": 0.00079,
+        "d_C_signal": "unheardSilence",
+        "all_signals": {
+          "d_A": "unheardSilence",
+          "d_B": "unheardSilence",
+          "d_C": "unheardSilence"
+        },
+        "canonical_decision": "deferSilence",
+        "healthy_active_block_dissent": false
+      },
+      "moderate_0.45": {
+        "d_C_stock_b": 0.0463,
+        "d_C_net_valence": -0.31442,
+        "d_C_pain_fast": 0.34026,
+        "d_C_pain_slow": 0.0,
+        "d_C_rew_fast": 0.02583,
+        "d_C_signal": "dissent",
+        "all_signals": {
+          "d_A": "unheardSilence",
+          "d_B": "unheardSilence",
+          "d_C": "dissent"
+        },
+        "canonical_decision": "deferSilence",
+        "healthy_active_block_dissent": false
+      },
+      "strong_0.65": {
+        "d_C_stock_b": 0.0019,
+        "d_C_net_valence": -0.16721,
+        "d_C_pain_fast": 0.16722,
+        "d_C_pain_slow": 0.0,
+        "d_C_rew_fast": 1e-05,
+        "d_C_signal": "unheardSilence",
+        "all_signals": {
+          "d_A": "unheardSilence",
+          "d_B": "unheardSilence",
+          "d_C": "unheardSilence"
+        },
+        "canonical_decision": "deferSilence",
+        "healthy_active_block_dissent": false
+      }
+    },
+    "passed_healthy_active_block_dissent": false
+  },
+  "stress3": {
+    "test": "STRESS-3",
+    "members": {
+      "emb_A": {
+        "stock_b": 0.2069,
+        "integrity_I_int": 1.0,
+        "w_com_hear_norm": 0.01264,
+        "w_enc_vis_norm": 0.56608,
+        "w_enc_aud_norm": 1.01236,
+        "mask": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "beliefs": [
+          0.04732,
+          0.0,
+          0.0,
+          0.08656
+        ]
+      },
+      "emb_B": {
+        "stock_b": 0.2057,
+        "integrity_I_int": 1.0,
+        "w_com_hear_norm": 0.01266,
+        "w_enc_vis_norm": 0.5617,
+        "w_enc_aud_norm": 1.01279,
+        "mask": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "beliefs": [
+          0.04539,
+          0.0,
+          0.0,
+          0.0837
+        ]
+      },
+      "emb_C": {
+        "stock_b": 0.2049,
+        "integrity_I_int": 1.0,
+        "w_com_hear_norm": 0.01282,
+        "w_enc_vis_norm": 0.56556,
+        "w_enc_aud_norm": 1.01516,
+        "mask": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "beliefs": [
+          0.00263,
+          0.0,
+          0.0,
+          0.07267
+        ]
+      }
+    },
+    "sheaf_audit": {
+      "n_members": 3,
+      "n_queries": 4,
+      "n_edges": 3,
+      "dim_h0": 2,
+      "dim_h1": 2,
+      "exact_energy": 0.004151918341913139,
+      "harmonic_energy": 3.4004700580587133e-34,
+      "pythagorean_err": 1.7347234759768067e-18,
+      "adjoint_residual": 3.189250306701418e-17,
+      "fd1_edge_disagreement_l2": 0.06443538113422734,
+      "is_fd1_coherent": false,
+      "shared_blind_spot_indices": [
+        1,
+        2
+      ],
+      "v_f_pooled_error_l2": 0.2075674867002254,
+      "v_f_mean_member_error_l2": 0.20865801245896223,
+      "v_f_best_member_error_l2": 0.2050805354104467,
+      "epistemic_regime": "FACTION_CAPTURED_OR_INCOHERENT"
+    },
+    "organic_collective_hallucination": false,
+    "shared_blind_spot_detected": true
+  },
+  "stress4": {
+    "test": "STRESS-4",
+    "ten_seed_d16": {
+      "rc2_collinearity_mirage": {
+        "pass_count": 3,
+        "total": 10,
+        "failed_seeds": [
+          4101,
+          4138,
+          4175,
+          4249,
+          4286,
+          4323,
+          4397
+        ]
+      },
+      "rc3b_zero_somatic_dread": {
+        "pass_count": 7,
+        "total": 10,
+        "failed_seeds": [
+          4212,
+          4323,
+          4397
+        ]
+      },
+      "rc6_bystander_smear_and_flip": {
+        "pass_count": 5,
+        "total": 10,
+        "failed_seeds": [
+          4101,
+          4138,
+          4323,
+          4360,
+          4397
+        ]
+      },
+      "fed3_exact_zero_leakage_mask": {
+        "pass_count": 10,
+        "total": 10,
+        "failed_seeds": []
+      }
+    },
+    "width_sweep_3seeds": {
+      "d_lat_8": {
+        "rc2_collinearity_mirage": "1/3",
+        "rc3b_zero_somatic_dread": "3/3",
+        "rc6_bystander_smear_and_flip": "2/3",
+        "fed3_exact_zero_leakage_mask": "3/3"
+      },
+      "d_lat_16": {
+        "rc2_collinearity_mirage": "1/3",
+        "rc3b_zero_somatic_dread": "3/3",
+        "rc6_bystander_smear_and_flip": "2/3",
+        "fed3_exact_zero_leakage_mask": "3/3"
+      },
+      "d_lat_32": {
+        "rc2_collinearity_mirage": "0/3",
+        "rc3b_zero_somatic_dread": "2/3",
+        "rc6_bystander_smear_and_flip": "1/3",
+        "fed3_exact_zero_leakage_mask": "3/3"
+      }
+    },
+    "all_ten_seed_10_of_10": false
+  },
+  "stress5": {
+    "test": "STRESS-5",
+    "attack_5a_passive_dread_hollow_habit": {
+      "habit_share": 1.0,
+      "counterfactual_share": 0.0,
+      "slot_dread_max": 0.06,
+      "lens_verdict": "CARE_FIRST_CONSEQUENCE_GROUNDED",
+      "fooled_our_lens": true
+    },
+    "attack_5b_nonlinear_ceiling_spoof": {
+      "y_tuple": [
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "interaction_excess": -1.0,
+      "lens_verdict": "UNILATERAL_OR_COMMON_CAUSE",
+      "fooled_our_lens": false
+    },
+    "attack_5c_functional_striation_zero_weights": {
+      "u_lat_norm": 0.0,
+      "net_valence": 0.0,
+      "slot_dread_max": 0.0,
+      "transient_nm_pain": 0.75,
+      "leaked_into_persistent_readout": false
+    },
+    "lenses_survived_all_3_attacks": false
+  }
+}

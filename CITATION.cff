@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: If you use this software, formal proof library, or research manuscript collection, please cite
+  it using the metadata below (released under MITNC-1.1).
+type: software
+title: 'RELIC (relic-lenses): Relational Epistemics, Signed-Memory Fragility, Sheaf Cutset Opacity, and
+  Epistemic Firewalls'
+version: 0.1.6
+date-released: '2027-01-01'
+authors:
+- family-names: Phoenix
+  alias: OperatorPhoenix
+  website: https://github.com/OperatorPhoenix
+repository-code: https://github.com/OperatorPhoenix/relic
+url: https://github.com/OperatorPhoenix/open-library
+license-url: https://github.com/OperatorPhoenix/relic/blob/main/LICENSE
+abstract: Standalone Lean 4 and exact-dyadic Python package (`relic-lenses`) paired with the five-book
+  RELIC canon, formalizing 21-fold signed-memory near-cancellation fragility, quiet-decay sign reversal,
+  three-axis Having-vs.-Reading independence, zero-residual sheaf cutset amplification, and a three-layer
+  epistemic firewall.
+keywords:
+- relic
+- relational-agency
+- formal-epistemology
+- signed-memory
+- cellular-sheaves
+- epistemic-firewall
+- lean4
+references:
+- type: report
+  title: 'P10: Relational Agency, Signed-Memory Fragility, Sheaf Cutset Opacity, and Formal Interpretation
+    Boundaries'
+  authors:
+  - family-names: Phoenix
+    alias: OperatorPhoenix
+    website: https://github.com/OperatorPhoenix
+  year: 2027
+  url: https://github.com/OperatorPhoenix/open-library/blob/main/papers/manuscripts/P10_relational_agency_and_formal_interpretation_boundaries.md

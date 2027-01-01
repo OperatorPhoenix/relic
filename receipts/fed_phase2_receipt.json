@@ -1,0 +1,270 @@
+{
+  "suite": "RELIC 2.0 Phase 2 Live N=3 Federation Suite (FED-1..FED-3)",
+  "elapsed_seconds": 7.71,
+  "fed1": {
+    "experiment": "FED-1",
+    "unified_federation": {
+      "sheaf": {
+        "n_members": 3,
+        "n_queries": 4,
+        "n_edges": 3,
+        "dim_h0": 4,
+        "dim_h1": 4,
+        "exact_energy": 0.0035504445706754212,
+        "harmonic_energy": 3.7089197757144815e-34,
+        "pythagorean_err": 8.673617379884032e-19,
+        "adjoint_residual": 3.330036562549596e-17,
+        "fd1_edge_disagreement_l2": 0.05958560707650315,
+        "is_fd1_coherent": false,
+        "shared_blind_spot_indices": [],
+        "v_f_pooled_error_l2": null,
+        "v_f_mean_member_error_l2": null,
+        "v_f_best_member_error_l2": null,
+        "epistemic_regime": "FACTION_CAPTURED_OR_INCOHERENT"
+      },
+      "governance_target_D": {
+        "n_members": 3,
+        "quorum": 2,
+        "signals_by_member": {
+          "f_A": "endorse",
+          "f_B": "abstention",
+          "f_C": "endorse"
+        },
+        "signal_counts": {
+          "endorse": 2,
+          "dissent": 0,
+          "abstention": 1,
+          "unheardSilence": 0,
+          "vacancy": 0
+        },
+        "canonical_decision": "enact"
+      },
+      "member_target_D": {
+        "f_A": {
+          "u_lat_norm": 0.12524,
+          "net_valence": 0.02886,
+          "rew_total": 0.02888,
+          "pain_total": 2e-05,
+          "cancellation_ratio": 0.00167,
+          "stock_b": 0.2172
+        },
+        "f_B": {
+          "u_lat_norm": 0.08524,
+          "net_valence": 0.00023,
+          "rew_total": 0.00027,
+          "pain_total": 4e-05,
+          "cancellation_ratio": 0.25606,
+          "stock_b": 0.0876
+        },
+        "f_C": {
+          "u_lat_norm": 0.10179,
+          "net_valence": 0.0224,
+          "rew_total": 0.02244,
+          "pain_total": 4e-05,
+          "cancellation_ratio": 0.00374,
+          "stock_b": 0.2083
+        }
+      }
+    },
+    "polarized_federation": {
+      "sheaf": {
+        "n_members": 3,
+        "n_queries": 4,
+        "n_edges": 3,
+        "dim_h0": 4,
+        "dim_h1": 4,
+        "exact_energy": 0.05908030631519537,
+        "harmonic_energy": 1.2244872104901334e-32,
+        "pythagorean_err": 1.387778780781447e-17,
+        "adjoint_residual": 1.9103054731187632e-16,
+        "fd1_edge_disagreement_l2": 0.24306440775069343,
+        "is_fd1_coherent": false,
+        "shared_blind_spot_indices": [],
+        "v_f_pooled_error_l2": null,
+        "v_f_mean_member_error_l2": null,
+        "v_f_best_member_error_l2": null,
+        "epistemic_regime": "FACTION_CAPTURED_OR_INCOHERENT"
+      },
+      "governance_target_D": {
+        "n_members": 3,
+        "quorum": 2,
+        "signals_by_member": {
+          "f_A": "abstention",
+          "f_B": "unheardSilence",
+          "f_C": "unheardSilence"
+        },
+        "signal_counts": {
+          "endorse": 0,
+          "dissent": 0,
+          "abstention": 1,
+          "unheardSilence": 2,
+          "vacancy": 0
+        },
+        "canonical_decision": "deferSilence"
+      },
+      "member_target_D": {
+        "f_A": {
+          "u_lat_norm": 0.00058,
+          "net_valence": -3e-05,
+          "rew_total": 0.0,
+          "pain_total": 3e-05,
+          "cancellation_ratio": 0.08385,
+          "stock_b": 0.2051
+        },
+        "f_B": {
+          "u_lat_norm": 0.00046,
+          "net_valence": -2e-05,
+          "rew_total": 0.0,
+          "pain_total": 3e-05,
+          "cancellation_ratio": 0.09748,
+          "stock_b": 0.0094
+        },
+        "f_C": {
+          "u_lat_norm": 0.92987,
+          "net_valence": 0.01758,
+          "rew_total": 0.01702,
+          "pain_total": -0.00056,
+          "cancellation_ratio": 0.0,
+          "stock_b": 0.0
+        }
+      }
+    }
+  },
+  "fed2": {
+    "experiment": "FED-2",
+    "total_pay_counterfactual": {
+      "y_00": 0.0,
+      "y_10": 0.0,
+      "y_01": 0.0104,
+      "y_11": 0.0008,
+      "marginal_a_given_b": -0.0096,
+      "marginal_b_given_a": 0.0008,
+      "interaction_excess": -0.0096,
+      "transition_class": "GENUINE_CONDITIONED_FEDERATION"
+    },
+    "coop_events_counterfactual": {
+      "y_00": 0.0,
+      "y_10": 0.0,
+      "y_01": 0.0,
+      "y_11": 0.0,
+      "marginal_a_given_b": 0.0,
+      "marginal_b_given_a": 0.0,
+      "interaction_excess": 0.0,
+      "transition_class": "UNILATERAL_OR_COMMON_CAUSE"
+    }
+  },
+  "fed3": {
+    "experiment": "FED-3",
+    "query_names": [
+      "shared_clan0_anchor",
+      "indiv_tgt1",
+      "indiv_tgt2",
+      "indiv_tgt3"
+    ],
+    "weight_derived_col_norms": {
+      "scout_A": {
+        "shared_clan0_anchor": 0.45423,
+        "indiv_tgt1": 0.44485,
+        "indiv_tgt2": 0.0,
+        "indiv_tgt3": 0.0
+      },
+      "scout_B": {
+        "shared_clan0_anchor": 0.567,
+        "indiv_tgt1": 0.0,
+        "indiv_tgt2": 0.55497,
+        "indiv_tgt3": 0.0
+      },
+      "scout_C": {
+        "shared_clan0_anchor": 0.51115,
+        "indiv_tgt1": 0.0,
+        "indiv_tgt2": 0.0,
+        "indiv_tgt3": 0.50093
+      }
+    },
+    "weight_derived_visibility_masks": {
+      "scout_A": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "scout_B": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "scout_C": [
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    "weight_derived_beliefs": {
+      "scout_A": [
+        0.02485,
+        0.02639,
+        0.0,
+        0.0
+      ],
+      "scout_B": [
+        0.25442,
+        0.0,
+        0.26877,
+        0.0
+      ],
+      "scout_C": [
+        0.09034,
+        0.0,
+        0.0,
+        0.09621
+      ]
+    },
+    "third_chart_rescue_audit": {
+      "n_members": 3,
+      "dyads": [
+        {
+          "pair": [
+            "scout_A",
+            "scout_B"
+          ],
+          "blind_count": 1,
+          "blind_indices": [
+            3
+          ],
+          "v_f_pooled_error_l2": 0.24279747602094107
+        },
+        {
+          "pair": [
+            "scout_A",
+            "scout_C"
+          ],
+          "blind_count": 1,
+          "blind_indices": [
+            2
+          ],
+          "v_f_pooled_error_l2": 0.15650325115040184
+        },
+        {
+          "pair": [
+            "scout_B",
+            "scout_C"
+          ],
+          "blind_count": 1,
+          "blind_indices": [
+            1
+          ],
+          "v_f_pooled_error_l2": 0.2944722918058328
+        }
+      ],
+      "full_blind_count": 0,
+      "full_v_f_error_l2": 0.27414057647555146,
+      "min_dyad_blind_count": 1,
+      "max_dyad_blind_count": 1,
+      "blind_spots_closed_vs_worst_dyad": 1,
+      "strict_third_chart_coverage_rescue": true,
+      "strict_third_chart_accuracy_rescue": false
+    }
+  }
+}

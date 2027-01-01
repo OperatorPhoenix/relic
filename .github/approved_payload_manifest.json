@@ -1,0 +1,39 @@
+{
+  "dist_info_files": {
+    "relic_lenses-0.1.6.dist-info/METADATA": "24d414d8217325d4452bd3625d09e0cb1a06f831014c2e5d91a8881091420938",
+    "relic_lenses-0.1.6.dist-info/RECORD": "2ca13494745ab14f63853a7877123346f5bb38c84a7086436d09f1793e9ac3e7",
+    "relic_lenses-0.1.6.dist-info/WHEEL": "ff309ddcdd65ebd02bc724dbf2bcc4a0ff53a5b61792a44548d383e4ebb19d3b",
+    "relic_lenses-0.1.6.dist-info/entry_points.txt": "76b5d4ab8faf5583b4af88c265dd8169e186c85de456ecf3b7505949449acf6e",
+    "relic_lenses-0.1.6.dist-info/licenses/LICENSE": "61a195078c8d591bb2b2e8ef6e8e76cf0a19b560ca2046e2d5fa76b0d03f0989",
+    "relic_lenses-0.1.6.dist-info/top_level.txt": "c2a4d94c6c8ead8f93477c99d16dd2db92b2a9a5233a19c9bbb178022b2d56c4"
+  },
+  "dist_name": "relic-lenses",
+  "expected_wheel_generator": "setuptools (80.9.0)",
+  "installed_file_count": 11,
+  "installed_files": {
+    "relic_lenses/__init__.py": "d9d54b7d9572e7587cd74a02ddbf83689bee61c9b636cba004de6208f0e641f1",
+    "relic_lenses/__main__.py": "b04a2102920f6f7fcc37e8e77b9c1d600a8f0b70dcba21153c52fa465e01cc1b",
+    "relic_lenses/certificates.py": "02791279e99b129adfbf7b067b4ec72b7d7d5e52bba47b65404544c6bb5915bb",
+    "relic_lenses/cli.py": "53c6d4d847e15b5e0989dfcac9729fe519de0ff469a97d1ed850a1e71008b7f7",
+    "relic_lenses/federation_lens.py": "4b0197159fce51757dd4e7f384630d8d66c2f82fe05009c0a2e8805402cb4e49",
+    "relic_lenses/gen_book1_coverage.py": "e0e8e534a0b6aa046d18b3dadaf298541c707589f2436084129b210530d148af",
+    "relic_lenses/having_reading_lens.py": "fa0c59710848aaacd2d5ae2eef26adf2aa6e38df98a55907bce65b745fe89748",
+    "relic_lenses/relic_cross_field_cert.py": "ac2d1469c224e5c7cbdac9f2da4268dd9b30a0ce6eeab06c99da8dba915a462c",
+    "relic_lenses/relic_lens.py": "d1e1e677feb6c5cc4b207115e822af21c6665042f1b99bf06656c18cf9dedf98",
+    "relic_lenses/resumable_audit.py": "57274ac011a9adb72b39040b0d825d0663ab480ee48eaf67368fea6b3148a72a",
+    "relic_lenses/single_agent_physics_lens.py": "a3571121325d4203c38f3ac5a37585f4a7ef309199509d4bdcfc9d932218aa20"
+  },
+  "py_pkg": "relic_lenses",
+  "repo": "relic",
+  "schema_version": "open-library-approved-payload-manifest/v2",
+  "source_anchor_sha256": {
+    "CITATION.cff": "d93e39e6ede58ecd3b7239ab0d3050bff1659300e3a88a006ec89aea7bf3b404",
+    "LICENSE": "61a195078c8d591bb2b2e8ef6e8e76cf0a19b560ca2046e2d5fa76b0d03f0989",
+    "README.md": "465145332c2e2346928f54bef721aff853dcd95f62665d3573c30b30d48685c1",
+    "pyproject.toml": "4d06eaa636baec65b1264877ca2f9626a27725d20cd13019285938617e0db533"
+  },
+  "source_date_epoch": 1798761600,
+  "version": "0.1.6",
+  "wheel_dist_info_sha256": "a19bb2c01e10b69404fc55154d7bbbbcd76c87f9e54655c8788493ccb94dd98c",
+  "wheel_installed_payload_sha256": "a3b97bb40e6fdcf4dc13bc103d7e0c07c5ae71f335e5652f62a140cd89169743"
+}

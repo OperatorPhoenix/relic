@@ -1,0 +1,21 @@
+name = "relic"
+version = "0.1.6"
+defaultTargets = ["Relic"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.32.1"
+
+[[require]]
+name = "verification-kernel"
+git = "https://github.com/OperatorPhoenix/verification-kernel.git"
+rev = "2f642f4fa5e81e873d0d80839e2ce054700ce51d"
+
+[[require]]
+name = "economic-networks"
+git = "https://github.com/OperatorPhoenix/economic-networks.git"
+rev = "406d0de6985b3b8e88609d731c1a5b0ae08af45a"
+
+[[lean_lib]]
+name = "Relic"

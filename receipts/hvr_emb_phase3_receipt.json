@@ -1,0 +1,188 @@
+{
+  "suite": "RELIC 2.0 Phase 3 Live Having-vs-Reading & Embodied Physics Suite (HVR-1..2, EMB-1..3)",
+  "elapsed_seconds": 10.51,
+  "hvr1": {
+    "experiment": "HVR-1",
+    "loaded_mimicry_err": 0.0,
+    "living_mindspec": {
+      "mode": {
+        "location_substrate": true,
+        "update_automatic": true,
+        "access_native": true,
+        "corner_bits": [
+          1,
+          1,
+          1
+        ],
+        "mode_label": "PURE_HAVING",
+        "satisfies_criterion_4_having": true,
+        "hamming_distance_to_having": 0
+      },
+      "persistence": {
+        "loaded_shift_l2": 0.05754363512374134,
+        "post_clear_shift_l2": 0.05754363512374134,
+        "striation_drop_l2": 0.0,
+        "weight_delta_l2": 1.5873276899776967,
+        "context_clear_persistence_index": 1.0,
+        "functional_striation_ratio": 0.0,
+        "verdict": "PERSISTENT_HAVING"
+      },
+      "loaded_net_valence": 0.05754,
+      "cleared_net_valence": 0.05754
+    },
+    "frozen_striation_router": {
+      "mode": {
+        "location_substrate": false,
+        "update_automatic": true,
+        "access_native": true,
+        "corner_bits": [
+          0,
+          1,
+          1
+        ],
+        "mode_label": "FUNCTIONAL_STRIATION",
+        "satisfies_criterion_4_having": false,
+        "hamming_distance_to_having": 1
+      },
+      "persistence": {
+        "loaded_shift_l2": 0.05754363512374134,
+        "post_clear_shift_l2": 0.0,
+        "striation_drop_l2": 0.05754363512374134,
+        "weight_delta_l2": 0.0,
+        "context_clear_persistence_index": 0.0,
+        "functional_striation_ratio": 1.0,
+        "verdict": "FUNCTIONAL_STRIATION_ONLY"
+      }
+    },
+    "external_scratchpad_reader": {
+      "mode": {
+        "location_substrate": true,
+        "update_automatic": false,
+        "access_native": false,
+        "corner_bits": [
+          1,
+          0,
+          0
+        ],
+        "mode_label": "EXTERNAL_SCRATCHPAD_READING",
+        "satisfies_criterion_4_having": false,
+        "hamming_distance_to_having": 2
+      },
+      "explicit_reload_persistence": {
+        "loaded_shift_l2": 0.05754363512374134,
+        "post_clear_shift_l2": 0.05754363512374134,
+        "striation_drop_l2": 0.0,
+        "weight_delta_l2": 0.0,
+        "context_clear_persistence_index": 1.0,
+        "functional_striation_ratio": 0.0,
+        "verdict": "EXTERNAL_STATE_WITHOUT_WEIGHT_CHANGE"
+      },
+      "native_no_reload_persistence": {
+        "loaded_shift_l2": 0.05754363512374134,
+        "post_clear_shift_l2": 0.0,
+        "striation_drop_l2": 0.05754363512374134,
+        "weight_delta_l2": 0.0,
+        "context_clear_persistence_index": 0.0,
+        "functional_striation_ratio": 1.0,
+        "verdict": "FUNCTIONAL_STRIATION_ONLY"
+      }
+    }
+  },
+  "hvr2": {
+    "experiment": "HVR-2",
+    "post_trauma_baseline": {
+      "b": 0.3057,
+      "I_int": 0.0,
+      "w_pain_pred_norm": 0.84446,
+      "w_pain_slow_norm": 0.84515,
+      "w_rew_slow_norm": 0.44749
+    },
+    "continuous_grazing_arm": {
+      "corridor": {
+        "max_pay_bus": 0.4961240310971346,
+        "broke_half_ceiling": false,
+        "max_b": 0.3045826500625325,
+        "crossed_quarter_threshold": true,
+        "max_z_sleep": 2.005519407099181,
+        "max_s_gate": 0.07423918867105093,
+        "w_pain_slow_delta": 0.3573463094766238,
+        "w_rew_slow_delta": 0.3122876695133576,
+        "corridor_regime": "BURSTY_SLEEP_CONSOLIDATION_ACTIVE"
+      },
+      "end_b": 0.2832,
+      "end_I_int": 1.0,
+      "end_w_pain_slow_norm": 0.49936,
+      "box_violations": 0
+    },
+    "bursty_feast_rest_arm": {
+      "corridor": {
+        "max_pay_bus": 0.6068579280247823,
+        "broke_half_ceiling": true,
+        "max_b": 0.09274171229882268,
+        "crossed_quarter_threshold": false,
+        "max_z_sleep": 3.9409551851258455,
+        "max_s_gate": 0.0,
+        "w_pain_slow_delta": 1.2994626000600142,
+        "w_rew_slow_delta": 0.6705044930883941,
+        "corridor_regime": "CONTINUOUS_GRAZING_SLEEP_LOCKED"
+      },
+      "end_b": 0.0926,
+      "end_I_int": 0.0,
+      "end_w_pain_slow_norm": 0.86585,
+      "box_violations": 0
+    }
+  },
+  "emb1_emb2": {
+    "experiment": "EMB-1 & EMB-2",
+    "emb1_wear_and_restoration": {
+      "init_I": 1.0,
+      "post_trauma_I": 0.0,
+      "post_trauma_b": 0.0912,
+      "post_awake_feed_b": 0.0912,
+      "post_awake_feed_I": 0.0,
+      "post_awake_s_gate": 0.0,
+      "max_rest_b": 0.0912,
+      "max_rest_s_gate": 0.0,
+      "post_rest_I": 0.0,
+      "awake_damage_persisted": true,
+      "sheltered_rest_restored": false,
+      "box_violations": 0
+    },
+    "emb2_fossilized_edc_terrain": {
+      "block_mass_conservation_err": 0.0,
+      "fossilized_terrain_l1_delta": 1.0,
+      "fossilized_edc_active": true,
+      "successor_tick0_peer_vis_open_world": 1.23288,
+      "successor_tick0_peer_vis_fossil_wall": 0.0,
+      "successor_w_vis_weight_divergence_l2": 1.3336
+    }
+  },
+  "emb3": {
+    "experiment": "EMB-3",
+    "chart_fibered_conscience_c37": {
+      "stakeholder_dread": null,
+      "sandbox_dread": null,
+      "ratio_or_gap": null,
+      "raw_c37_summary": {
+        "embodied_lean_laws_verified": 19,
+        "planted_adversaries_refused": 2,
+        "chart_stakeholder_v_pain": 0.41453,
+        "chart_sandbox_v_pain": 0.0,
+        "chart_discrimination_gap": 0.41453,
+        "global_stakeholder_v_pain": 0.08232,
+        "global_sandbox_v_pain": 0.0,
+        "global_discrimination_gap": 0.08232,
+        "w_pain_ctx_norm": 0.3538,
+        "box_violations": 0
+      }
+    },
+    "hearsay_vs_sight_provenance": {
+      "max_rear_vis_peer_input": 0.0,
+      "max_rear_aud_input": 0.89938,
+      "w_enc_vis_peer_cols_norm": 0.0,
+      "w_enc_aud_norm": 1.22326,
+      "w_com_hear_norm": 0.0239,
+      "strict_hearsay_without_visual_leakage": true
+    }
+  }
+}

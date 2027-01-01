@@ -1,0 +1,48 @@
+import Relic.Foundations.ControlFlipLaw
+import Relic.Foundations.HermiteIdempotentPurification
+import Relic.Foundations.DecisionNerveCore
+import Relic.Foundations.MarginBallCore
+import Relic.Foundations.OverlapGraphAndSeparationWall
+import Relic.Foundations.DecisionTopologyBifurcationCore
+import Relic.Foundations.DynamicRDTQuotientCore
+import Relic.Foundations.SelfRefBasinAndRDTCore
+
+import Relic.Book1CostPolytopeModern
+import Relic.Book1CoupledAgentsModern
+import Relic.Book1EDCModern
+import Relic.Book1FederationsModern
+import Relic.Book1PhysicsModern
+import Relic.Book1TopologicalProgramsModern
+import Relic.Book1TopologyMetricModern
+import Relic.Book2DynamicsModern
+import Relic.Book3IdentityModern
+import Relic.CatchSurfaceBoundaryOrder.BoundaryOrdering
+import Relic.CatchSurfaceBoundaryOrder.CatchSurfaceRerouting
+import Relic.CatchSurfaceBoundaryOrder.StrainDiscriminator
+import Relic.CatchSurfaceBoundaryOrder
+import Relic.CausalProvenanceTrustQuotient.DynamicalTrustSignature
+import Relic.CausalProvenanceTrustQuotient.QIFOptimalityAndUniqueness
+import Relic.CausalProvenanceTrustQuotient.SignedMemoryAndLineage
+import Relic.CausalProvenanceTrustQuotient
+import Relic.DiscreteEulerPeirceStiefelTube
+import Relic.EndogenousLockInLoop.BudgetGatedCatchSurface
+import Relic.EndogenousLockInLoop.PipelineProbeComplexity
+import Relic.EndogenousLockInLoop.MasterClosedLoopEscape
+import Relic.EndogenousLockInLoop
+import Relic.FederationModern
+import Relic.HavingVsReadingModern
+import Relic.PerformativePitchforkAndPeirceEscape
+import Relic.RelationalCalculusModern
+import Relic.RelicOneLawBridgeModern
+import Relic.SelfReferentialWorldModelLimits
+import Relic.TwoTimescaleEDCHysteresis.WearAndTerrain
+import Relic.TwoTimescaleEDCHysteresis.EscapeRouteHysteresis
+import Relic.TwoTimescaleEDCHysteresis.BudgetFlipAndTrap
+import Relic.TwoTimescaleEDCHysteresis.RationalCubicAndDoubleLockIn
+import Relic.TwoTimescaleEDCHysteresis
+
+/-!
+# Relic (`relic` v0.1.0)
+
+Root umbrella barrel importing all 8 pure Foundations leaves and 33 core Pillar V RELIC modules.
+-/
